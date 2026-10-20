@@ -12,7 +12,7 @@ public class Alunos {
         this.provaFinal = 0;
 
     }
-    public int getNota1(){
+    public int getNota1() {
         return nota1;
     }
     public void setNota1(int nota1) {
